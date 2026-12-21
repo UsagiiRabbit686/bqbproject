@@ -102,6 +102,17 @@
             -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; filter:drop-shadow(3px 3px 0 #1a1a1a);
         }
         .home-subtitle { font-size:1rem; color:#ccc; letter-spacing:2px; margin-bottom:2.5rem; text-shadow:2px 2px 0 #000; font-family:var(--font-pixel-zh); opacity:0.85; }
+        /* 投稿已截止副标题：放大加粗 */
+        .home-subtitle-closed {
+            color: var(--pixel-yellow);
+            opacity: 1;
+            font-size: clamp(1.4rem, 3.2vw, 2rem);
+            font-weight: 900;
+            letter-spacing: 6px;
+            margin-top: -1.4rem;
+            margin-bottom: 2.5rem;
+            text-shadow: 3px 3px 0 #1a1a1a, -2px -2px 0 #1a1a1a, 2px -2px 0 #1a1a1a, -2px 2px 0 #1a1a1a;
+        }
         .pixel-btn {
             display:inline-block; font-family:var(--font-pixel-zh); font-size:1.1rem; font-weight:bold; letter-spacing:2px; text-transform:uppercase;
             cursor:pointer; border:3px solid #1a1a1a; box-shadow:var(--pixel-shadow); padding:1rem 2.5rem;
@@ -138,7 +149,9 @@
             <div class="home-badge">BQB Community</div>
             <h1 class="home-title">比奇堡小区二期入驻中心</h1>
             <p class="home-subtitle">—— 欢~~迎回家！ ——</p>
-            <a href="form.html" class="pixel-btn btn-yellow">▶ 点击报名</a>
+            <p class="home-subtitle home-subtitle-closed"> 投稿已截止 </p>
+            <a href="https://www.bilibili.com/video/BV1DV8F6bEkz/?spm_id_from=333.1387.0.0&amp;vd_source=14c0ed18b34449b2bb94c59161da580e"
+               target="_blank" rel="noopener noreferrer" class="pixel-btn btn-yellow">▶ 往期回顾</a>
         </div>
 
         <div class="slide-dots" id="slideDots">
